@@ -78,8 +78,11 @@ h2 { font-size: 34px; margin: 0 0 8px; font-weight: 700; letter-spacing: 1px; }
 .plan ul { margin: 0; padding-left: 20px; color: var(--dim); }
 .plan li { margin: 6px 0; }
 
-.shots { display: flex; gap: 40px; justify-content: center; flex-wrap: wrap; }
-.shots figure { margin: 0; width: 290px; text-align: center; }
+.wide { margin: 0 auto 50px; max-width: 980px; text-align: center; }
+.wide img { width: 100%; border-radius: 18px; border: 10px solid #16273a; box-shadow: 0 0 0 1px var(--border), 0 20px 60px rgba(46,168,255,.12); }
+.wide figcaption { color: var(--dim); font-size: 16px; margin-top: 14px; }
+.shots { display: flex; gap: 34px; justify-content: center; flex-wrap: wrap; }
+.shots figure { margin: 0; width: 280px; text-align: center; }
 .shots img { width: 100%; border-radius: 34px; border: 8px solid #16273a; box-shadow: 0 0 0 1px var(--border), 0 20px 60px rgba(46,168,255,.12); }
 .shots figcaption { color: var(--dim); font-size: 16px; margin-top: 14px; }
 .note { color: var(--dim); font-size: 16px; font-weight: 300; }
