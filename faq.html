@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ – Offcoad</title>
+  <meta name="description" content="Answers to common questions about Offcoad: vehicles, OBD-II adapters, scanning, tire pressures, privacy, license and refunds.">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=5">
+  <style>
+    .faq details { border-bottom: 1px solid var(--border); padding: 4px 0; }
+    .faq summary { cursor: pointer; list-style: none; font-size: 21px; padding: 14px 34px 14px 0; position: relative; color: var(--text); }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; position: absolute; right: 4px; top: 10px; font-size: 26px; color: var(--line); font-weight: 300; }
+    .faq details[open] summary::after { content: "\2212"; }
+    .faq details > :not(summary) { margin: 0 0 14px; }
+    .faq ul, .faq ol { padding-left: 22px; }
+    .faq b { font-weight: 700; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/"><img src="assets/icon-512.png?v=2" alt="">OFFCOAD</a>
+      <nav><a href="about.html">About</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a></nav>
+    </header>
+
+    <main class="doc faq">
+      <h1>FAQ</h1>
+      <div class="date">Common questions about Offcoad</div>
+
+      <details>
+        <summary>Does the app work with every vehicle?</summary>
+        <p>Offcoad is built for the Jeep® Wrangler JK and JL and the Gladiator JT. On these vehicles it shows the full 4x4 dashboard: transfer case, lockers, tire pressures, gear and the drivetrain drawing.</p>
+        <p>Other vehicles with a standard OBD-II port may connect and show basic data such as rpm, speed and battery voltage, but they are not supported. The 4x4 data and the drawings are made for Jeep vehicles only. More vehicles may be supported in the future.</p>
+      </details>
+
+      <details>
+        <summary>Do I need an OBD-II adapter to connect to my vehicle?</summary>
+        <p>Yes. Offcoad talks to your vehicle through a Bluetooth OBD-II adapter that plugs into the 16-pin port under the dashboard. The adapter must work with ELM327 commands.</p>
+        <ul>
+          <li><b>Android:</b> classic Bluetooth or Bluetooth Low Energy (BLE) adapters.</li>
+          <li><b>iPhone:</b> Bluetooth Low Energy (BLE) adapters only.</li>
+          <li>Cable (USB) adapters are not supported.</li>
+        </ul>
+        <p>We test with the Vgate iCar Pro BT4.0, which works with both Android and iPhone.</p>
+        <p>Without an adapter you can still tap <b>Try the demo</b> on the first screen to look around.</p>
+      </details>
+
+      <details>
+        <summary>Does the app come with an OBD-II adapter?</summary>
+        <p>No. The adapter is sold separately by electronics and auto-parts stores.</p>
+      </details>
+
+      <details>
+        <summary>How do I scan for fault codes?</summary>
+        <ol>
+          <li>Plug the adapter into the OBD-II port and turn the ignition ON, or start the engine.</li>
+          <li>Open Offcoad and tap <b>Connect</b>, then choose your adapter.</li>
+          <li>On the home screen, tap <b>Scan</b>.</li>
+        </ol>
+        <p>Offcoad checks all of the vehicle's modules and lists the codes it finds, most urgent first, with an urgency level from 1 to 5. Tap a code to see what it means, what you may notice, whether you can keep driving, and where the part is on the vehicle.</p>
+      </details>
+
+      <details>
+        <summary>Does the app clear codes from my vehicle or its computer?</summary>
+        <p>No. Offcoad is read-only by design. It never writes, changes or clears anything in your vehicle's computers.</p>
+        <p>After a repair, scan again to see whether the code is gone. Many codes clear by themselves after a few drives once the fault is fixed. A workshop can clear the rest with its own tools.</p>
+      </details>
+
+      <details>
+        <summary>Does the app cover all of my vehicle's fault codes?</summary>
+        <p>Offcoad reads every stored code from all the vehicle modules it can reach, not only the engine.</p>
+        <p>Most codes come with a full explanation in plain words. For a code that has no explanation in the app yet, Offcoad still shows the code and the system it belongs to, and suggests checking it with a qualified professional. Offcoad never makes up an explanation.</p>
+      </details>
+
+      <details>
+        <summary>What do the urgency levels 1 to 5 mean?</summary>
+        <p>Each code gets an urgency level from 1 (low) to 5 (urgent). The higher the level, the sooner it needs attention. The code page also says whether you can keep driving.</p>
+        <p>The urgency level and the advice on each code page are guidance only, and the app can be wrong. How to act is always your own decision and your own responsibility. We recommend asking a qualified mechanic before you decide what to do.</p>
+      </details>
+
+      <details>
+        <summary>Does the app work without reception?</summary>
+        <p>Yes. Every code explanation is inside the app, so scanning, live data and the tilt gauges all work with no internet connection, out on the trail.</p>
+        <p>Only a few things need reception: sharing a code by WhatsApp, email or an AI assistant, and the online license confirmation. A tow request by SMS works without internet.</p>
+      </details>
+
+      <details>
+        <summary>Why won't the app connect to my vehicle?</summary>
+        <p>Check these first:</p>
+        <ul>
+          <li>The ignition is ON, or the engine is running.</li>
+          <li>The adapter is pushed all the way into the OBD-II port.</li>
+          <li>The adapter is paired with your device. The pairing code is usually 1234 or 0000.</li>
+          <li>No other app or device is connected to the adapter at the same time.</li>
+          <li>Nothing else is plugged into the OBD-II port, such as a splitter, a tuner or a tracker.</li>
+        </ul>
+        <p>Still no connection? Tap <b>Connection log</b> on the first screen and send us what it shows at <a href="mailto:offcoad@gmail.com">offcoad@gmail.com</a>.</p>
+      </details>
+
+      <details>
+        <summary>Why don't I see the tilt gauges on the screen?</summary>
+        <p>The tilt gauges open from the arrow at the side of the home screen. They appear only when your phone, tablet or car screen has a working motion sensor (accelerometer).</p>
+        <p>Some car head units have no motion sensor, or one that does not send readings. On those the arrow does not appear.</p>
+      </details>
+
+      <details>
+        <summary>Why don't the tire pressures show right away?</summary>
+        <p>Tire pressures come from the vehicle's own tire-pressure system (TPMS). The tire sensors often stay quiet while the vehicle is parked and send their readings once you start driving. Offcoad checks them about every 20 seconds, so the pressures usually appear within the first minutes of driving.</p>
+        <p>Tire pressures are shown only on vehicles where Offcoad can read them.</p>
+      </details>
+
+      <details>
+        <summary>When I air down to 18 psi off-road, will all the tires show red?</summary>
+        <p>Not when you are in 4H or 4L. In 4H and 4L, Offcoad uses your own off-road tire-pressure line, set to 18 psi by default. A tire turns red only below that line, so tires at 18 psi stay normal.</p>
+        <p>In 2H the normal low-pressure line applies again (28 psi). Aired-down tires then show red, which reminds you to air up before you drive on the road.</p>
+        <p>To change the off-road line, tap the gear on the home screen. In <b>Tire pressure off-road (4H/4L)</b> choose any value from 4 to 30 psi, or switch the setting off.</p>
+      </details>
+
+      <details>
+        <summary>How do I change the units?</summary>
+        <p>Swipe the value itself:</p>
+        <ul>
+          <li><b>Speed:</b> swipe the speedometer to switch between km/h and mph.</li>
+          <li><b>Temperatures:</b> swipe a temperature tile to switch between °C and °F.</li>
+          <li><b>Oil pressure and tire pressures:</b> swipe the value to switch between psi and bar.</li>
+        </ul>
+        <p>Your choice is remembered on the device.</p>
+      </details>
+
+      <details>
+        <summary>How do I turn off the notifications?</summary>
+        <p>In the app, tap the gear at the top of the home screen to open <b>Manage notification</b>:</p>
+        <ul>
+          <li>Switch <b>All notification</b> off to stop every warning, or</li>
+          <li>switch off only the warnings you don't want.</li>
+        </ul>
+        <p>You can also change the limit of each warning there.</p>
+        <p>You can also turn them off in your phone's settings: <b>Settings › Apps › Offcoad › Notifications</b>.</p>
+      </details>
+
+      <details>
+        <summary>Does the app work on an Android car screen?</summary>
+        <p>Yes. Offcoad runs on Android head units as well as phones and tablets, with a layout made for wide car screens. You can move the data panel to the left or the right.</p>
+      </details>
+
+      <details>
+        <summary>Is the app safe for my vehicle?</summary>
+        <p>Yes. Offcoad only reads data and never writes to your vehicle's computers. Its requests are small and never overlap, so they don't load the vehicle's network.</p>
+      </details>
+
+      <details>
+        <summary>Will the adapter drain my battery?</summary>
+        <p>Offcoad disconnects from the adapter by itself when the engine is off and nobody uses the app. The adapter itself still draws a little power while plugged in, so unplug it if the vehicle will stand for a long time.</p>
+      </details>
+
+      <details>
+        <summary>Does the app track me?</summary>
+        <p>No. Offcoad uses your location only while the app is open on screen, never in the background. It uses it for the compass, and to add your location to a tow request message that you choose to send yourself.</p>
+        <p>Offcoad does not store your location or send it anywhere.</p>
+      </details>
+
+      <details>
+        <summary>Is my vehicle data saved or shared with anyone?</summary>
+        <p>Your scans, history, settings and vehicle details are saved only on your device. We don't sell or share them.</p>
+        <p>A few things do leave your device:</p>
+        <ul>
+          <li><b>VIN decoding:</b> to show your vehicle's model and year, Offcoad sends the VIN to the U.S. government's free vehicle database (NHTSA vPIC) over a secure connection.</li>
+          <li><b>License check:</b> your license is confirmed online with an anonymous key made from your VIN. The VIN itself is not stored.</li>
+          <li><b>Messages you send:</b> a tow request, or a code you share by WhatsApp, SMS or email, goes only where you choose to send it.</li>
+        </ul>
+        <p>Uninstalling the app deletes everything saved on your device. More details are in our <a href="privacy.html">Privacy Policy</a>.</p>
+      </details>
+
+      <details>
+        <summary>How long is the subscription?</summary>
+        <p>There is no subscription. Offcoad is a one-time purchase of $14.99 for one vehicle (VIN), for life. Nothing renews.</p>
+        <p>Each vehicle and each device needs its own license.</p>
+      </details>
+
+      <details>
+        <summary>Can I use my license on more than one device?</summary>
+        <p>No. Each license covers one vehicle on one device. Using Offcoad on another device, for example on your car screen and your phone, needs another license.</p>
+      </details>
+
+      <details>
+        <summary>Can I get a refund?</summary>
+        <p>Yes. You can cancel and get a full refund within 7 days of purchase, from the <b>License</b> screen in the app. Tap the license line under the vehicle name on the home screen to open it.</p>
+        <p>The 7-day refund is offered once per store account, and once per vehicle in 18 months. Full terms are in our <a href="terms.html">Terms of Use</a>.</p>
+      </details>
+
+      <details>
+        <summary>Is Offcoad an official Jeep app?</summary>
+        <p>No. Offcoad is an independent app. It is not affiliated with, endorsed by or sponsored by FCA US LLC or Stellantis. Jeep, Wrangler and Gladiator are registered trademarks of FCA US LLC.</p>
+        <p>The app gives information only and is not a substitute for a qualified mechanic.</p>
+      </details>
+
+      <h2>Still have a question?</h2>
+      <p><a href="mailto:offcoad@gmail.com">offcoad@gmail.com</a></p>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap">
+      <div class="links"><a href="/">Home</a><a href="about.html">About</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="mailto:offcoad@gmail.com">Contact us</a></div>
+    </div>
+  </footer>
+</body>
+</html>
