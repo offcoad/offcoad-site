@@ -112,7 +112,7 @@ footer p { margin: 14px 0 0; max-width: 80ch; }
 }
 
 /* Screens carousels (31 Dec 2026) */
-.carousel { position: relative; margin: 0 auto 56px; padding: 0 54px; max-width: 1180px; --per: 2; }
+.carousel { position: relative; margin: 0 auto 56px; padding: 0 54px; max-width: 1020px; --per: 1; }
 .carousel.phone { max-width: 1020px; --per: 3; }
 .car-view { overflow: hidden; }
 .car-track { display: flex; will-change: transform; }
@@ -120,7 +120,7 @@ footer p { margin: 14px 0 0; max-width: 80ch; }
 .carousel.wide .slide img { width: 100%; border-radius: 14px; border: 8px solid #16273a; box-shadow: 0 0 0 1px var(--border), 0 14px 40px rgba(46,168,255,.12); }
 .carousel.phone .slide img { width: 100%; max-width: 280px; border-radius: 30px; border: 8px solid #16273a; box-shadow: 0 0 0 1px var(--border), 0 14px 40px rgba(46,168,255,.12); }
 .carousel .slide figcaption { color: var(--dim); font-size: 15px; margin-top: 12px; }
-.car-btn { position: absolute; top: 42%; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--border); background: #0f1c2b; color: #2EA8FF; font-size: 30px; line-height: 38px; cursor: pointer; padding: 0; }
+.car-btn { position: absolute; top: 45%; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--border); background: #0f1c2b; color: #2EA8FF; font-size: 30px; line-height: 38px; cursor: pointer; padding: 0; }
 .car-btn:hover { background: #16273a; }
 .car-btn.prev { left: 4px; } .car-btn.next { right: 4px; }
 @media (max-width: 560px) { .carousel { padding: 0 44px; } .car-btn { width: 36px; height: 36px; font-size: 26px; line-height: 32px; } }
